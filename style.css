@@ -24,7 +24,16 @@ body{
 }
 
 .active {
-    color: #d99000;
+    display: inline-block;
+    padding: 1px 10px;
+    background: #d99000;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
 }
 
 
@@ -225,4 +234,27 @@ footer{
 
     padding:20px;
 
+}
+.hero {
+    min-height: 10vh;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items:end;
+    text-align:end;
+    padding: 20px;
+}
+.btn {
+    display: inline-block;
+    padding: 10px 10px;
+    background: #ffd700;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    text-align:end;
 }
